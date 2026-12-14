@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p3-gbdt-gpu",
+  "title": "cdd p3 gbdt gpu",
+  "code_file": "p3-gbdt-gpu.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["karthiksatya1610/cdd-p2-features"]
+}
