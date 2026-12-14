@@ -1,0 +1,19 @@
+# private notes
+CLAUDE.md
+PROJECT_WRITEUP.md
+summary.md
+
+# data and large artifacts (data comes from Kaggle and is never committed)
+*.parquet
+*.feather
+data/
+results/**/model_*.txt
+results/**/*.log
+*.log
+
+# python / editor
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.env
+kaggle.json
