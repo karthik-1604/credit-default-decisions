@@ -1,0 +1,7 @@
+{
+  "n_train": 458913,
+  "n_features": 1815,
+  "default_rate": 0.2589336105100531,
+  "n_test": 924621,
+  "elapsed_s": 547
+}
