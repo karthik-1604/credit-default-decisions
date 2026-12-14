@@ -1,0 +1,192 @@
+{
+  "assumptions": {
+    "neg_weight": 20,
+    "profit_per_good": 200.0,
+    "loss_per_default": 3000.0,
+    "loss_profit_ratio": 15.0,
+    "per": 100000,
+    "note": "illustrative unit economics, not company figures"
+  },
+  "sample_default_rate": 0.2589336105100531,
+  "population_default_rate": 0.01717036619171254,
+  "models": {
+    "p1 LightGBM (first model)": {
+      "best": {
+        "model": "p1 LightGBM (first model)",
+        "grid": 0.062,
+        "decline_rate": 0.06199960465444255,
+        "approval_rate": 0.9380003953455575,
+        "bad_rate_approved": 0.004319214573983226,
+        "defaulters_caught_share": 0.7640455111589861,
+        "good_declined_per_100k": 4888.066344070857,
+        "bad_approved_per_100k": 405.14249779785587,
+        "profit_per_100k": 17463551.91395801
+      },
+      "profit_no_model_per_100k": 14505482.818651987,
+      "uplift_vs_no_model_per_100k": 2958069.095306022,
+      "sensitivity": {
+        "5": {
+          "best_decline_rate": 0.024998526124018282,
+          "profit_per_100k": 18564291.626303658,
+          "profit_no_model": 17939556.056994494
+        },
+        "10": {
+          "best_decline_rate": 0.04599952489174237,
+          "profit_per_100k": 17921378.253219984,
+          "profit_no_model": 16222519.437823242
+        },
+        "15": {
+          "best_decline_rate": 0.06199960465444255,
+          "profit_per_100k": 17463551.91395801,
+          "profit_no_model": 14505482.818651987
+        },
+        "20": {
+          "best_decline_rate": 0.07699961621425418,
+          "profit_per_100k": 17109677.180700663,
+          "profit_no_model": 12788446.199480733
+        },
+        "30": {
+          "best_decline_rate": 0.10099865212596496,
+          "profit_per_100k": 16569544.982694961,
+          "profit_no_model": 9354372.961138226
+        },
+        "45": {
+          "best_decline_rate": 0.12799789264634143,
+          "profit_per_100k": 15986366.936164409,
+          "profit_no_model": 4203263.103624463
+        },
+        "60": {
+          "best_decline_rate": 0.14199769150561922,
+          "profit_per_100k": 15564823.95562882,
+          "profit_no_model": -947846.7538892986
+        }
+      }
+    },
+    "p8 LightGBM (best single)": {
+      "best": {
+        "model": "p8 LightGBM (best single)",
+        "grid": 0.064,
+        "decline_rate": 0.06399714010260489,
+        "approval_rate": 0.9360028598973951,
+        "bad_rate_approved": 0.004080810987468573,
+        "defaulters_caught_share": 0.7775440131955431,
+        "good_declined_per_100k": 5064.642466586364,
+        "bad_approved_per_100k": 381.9650754971297,
+        "profit_per_100k": 17497768.956357088
+      },
+      "profit_no_model_per_100k": 14505482.818651987,
+      "uplift_vs_no_model_per_100k": 2992286.1377051007,
+      "sensitivity": {
+        "5": {
+          "best_decline_rate": 0.024997659138146684,
+          "profit_per_100k": 18578423.49601071,
+          "profit_no_model": 17939556.056994494
+        },
+        "10": {
+          "best_decline_rate": 0.044997144726529534,
+          "profit_per_100k": 17947243.331722666,
+          "profit_no_model": 16222519.437823242
+        },
+        "15": {
+          "best_decline_rate": 0.06399714010260489,
+          "profit_per_100k": 17497768.956357088,
+          "profit_no_model": 14505482.818651987
+        },
+        "20": {
+          "best_decline_rate": 0.07699947171660891,
+          "profit_per_100k": 17146032.788249683,
+          "profit_no_model": 12788446.199480733
+        },
+        "30": {
+          "best_decline_rate": 0.09999786143485005,
+          "profit_per_100k": 16605149.202488596,
+          "profit_no_model": 9354372.961138226
+        },
+        "45": {
+          "best_decline_rate": 0.12299957459893233,
+          "profit_per_100k": 16042330.874176074,
+          "profit_no_model": 4203263.103624463
+        },
+        "60": {
+          "best_decline_rate": 0.14399956188313956,
+          "profit_per_100k": 15608346.64638305,
+          "profit_no_model": -947846.7538892986
+        }
+      }
+    },
+    "p9 blend (5 models)": {
+      "best": {
+        "model": "p9 blend (5 models)",
+        "grid": 0.063,
+        "decline_rate": 0.06299779438794266,
+        "approval_rate": 0.9370022056120574,
+        "bad_rate_approved": 0.0040850945709417,
+        "defaulters_caught_share": 0.7770727437977581,
+        "good_declined_per_100k": 4965.517081933633,
+        "bad_approved_per_100k": 382.7742623106214,
+        "profit_per_100k": 17515166.47284716
+      },
+      "profit_no_model_per_100k": 14505482.818651987,
+      "uplift_vs_no_model_per_100k": 3009683.6541951727,
+      "sensitivity": {
+        "5": {
+          "best_decline_rate": 0.02399990289758238,
+          "profit_per_100k": 18586847.70872974,
+          "profit_no_model": 17939556.056994494
+        },
+        "10": {
+          "best_decline_rate": 0.04399982197890103,
+          "profit_per_100k": 17965854.628432974,
+          "profit_no_model": 16222519.437823242
+        },
+        "15": {
+          "best_decline_rate": 0.06299779438794266,
+          "profit_per_100k": 17515166.47284716,
+          "profit_no_model": 14505482.818651987
+        },
+        "20": {
+          "best_decline_rate": 0.07599781403962241,
+          "profit_per_100k": 17170192.79453822,
+          "profit_no_model": 12788446.199480733
+        },
+        "30": {
+          "best_decline_rate": 0.09399716322222813,
+          "profit_per_100k": 16627690.83515015,
+          "profit_no_model": 9354372.961138226
+        },
+        "45": {
+          "best_decline_rate": 0.12199950639604377,
+          "profit_per_100k": 16059540.5437273,
+          "profit_no_model": 4203263.103624463
+        },
+        "60": {
+          "best_decline_rate": 0.14299906018731517,
+          "profit_per_100k": 15641754.501968635,
+          "profit_no_model": -947846.7538892986
+        }
+      }
+    }
+  },
+  "better_model": {
+    "compare": "p8 LightGBM (best single) minus p1 LightGBM (first model)",
+    "fixed_cutoff": {
+      "decline_rate": 0.064,
+      "extra_defaulters_caught_per_100k": 11.18411774361725,
+      "fewer_good_declined_per_100k": 11.270816330777052,
+      "profit_diff_per_100k": 35806.5164970085
+    },
+    "profit_diff_at_optima_per_100k": 34217.04239907861,
+    "ci95_diff_at_optima": [
+      23072.97756489245,
+      45777.58111404961
+    ],
+    "ci95_diff_fixed_cutoff": [
+      24189.572540722416,
+      46913.80192706145
+    ],
+    "share_bootstrap_positive": 1.0,
+    "B": 300
+  },
+  "note_blend": "p9 blend weights were tuned on these same OOF predictions, so its numbers are slightly optimistic",
+  "elapsed_s": 50
+}

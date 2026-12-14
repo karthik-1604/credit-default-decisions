@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p10-economics",
+  "title": "cdd p10 economics",
+  "code_file": "p10-economics.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["karthiksatya1610/cdd-p1-default-model", "karthiksatya1610/cdd-p3-gbdt-gpu", "karthiksatya1610/cdd-p5-winner-features-lgb", "karthiksatya1610/cdd-p8-series-lgb"]
+}
