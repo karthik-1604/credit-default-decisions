@@ -82,6 +82,15 @@ and October 2019.
 - **p11 `kaggle/p11_stability`, p11b `kaggle/p11b_r1_check`.** PSI of scores and of the 10 strongest inputs, by
   month, on raw values and as the model sees them; plus the check that explained R_1.
 
+## Repository layout
+
+```
+kaggle/<step>/        one folder per Kaggle kernel: the script that ran + kernel-metadata.json (its inputs)
+results/<step>/       what each kernel wrote: summaries, per fold scores, cutoff table, charts
+journey.md            build log, day by day
+requirements.txt      packages (standard Kaggle Python image)
+```
+
 ## Reproduce
 
 Each folder under `kaggle/` is one Kaggle kernel (`kernel-metadata.json` lists its inputs).

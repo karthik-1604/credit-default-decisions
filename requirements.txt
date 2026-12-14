@@ -1,0 +1,9 @@
+# All runs used the standard Kaggle Python image (December 2026); versions were not pinned.
+numpy
+pandas
+pyarrow
+scikit-learn
+lightgbm
+xgboost
+catboost
+matplotlib
