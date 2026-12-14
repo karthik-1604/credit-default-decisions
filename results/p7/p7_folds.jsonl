@@ -1,0 +1,5 @@
+{"fold": 0, "row_auc": 0.9437161274994443, "best_iter": 738, "secs": 2493.9}
+{"fold": 1, "row_auc": 0.9416761710977544, "best_iter": 605, "secs": 2152.6}
+{"fold": 2, "row_auc": 0.9420004141495368, "best_iter": 630, "secs": 2214.2}
+{"fold": 3, "row_auc": 0.9410613130778851, "best_iter": 589, "secs": 2104.5}
+{"fold": 4, "row_auc": 0.9419621756965694, "best_iter": 590, "secs": 2110.4}

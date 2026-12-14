@@ -1,0 +1,8 @@
+{
+  "n_row_features": 367,
+  "n_rows": 5531451,
+  "row_oof_auc": 0.9420821294845663,
+  "cust_amex_latest": 0.7893784744646379,
+  "cust_amex_mean": 0.7338979783224808,
+  "elapsed_s": 13599
+}
