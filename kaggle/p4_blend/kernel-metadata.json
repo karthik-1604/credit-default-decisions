@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p4-blend",
+  "title": "cdd p4 blend",
+  "code_file": "p4-blend.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["amex-default-prediction"],
+  "kernel_sources": ["karthiksatya1610/cdd-p1-default-model", "karthiksatya1610/cdd-p3-gbdt-gpu"]
+}
