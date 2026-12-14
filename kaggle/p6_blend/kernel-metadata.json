@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p6-blend",
+  "title": "cdd p6 blend",
+  "code_file": "p6-blend.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["amex-default-prediction"],
+  "kernel_sources": ["karthiksatya1610/cdd-p1-default-model", "karthiksatya1610/cdd-p3-gbdt-gpu", "karthiksatya1610/cdd-p5-winner-features-lgb"]
+}
