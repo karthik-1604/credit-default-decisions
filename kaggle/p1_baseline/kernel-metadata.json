@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p1-default-model",
+  "title": "cdd p1 default model",
+  "code_file": "p1-default-model.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["raddar/amex-data-integer-dtypes-parquet-format"],
+  "competition_sources": ["amex-default-prediction"],
+  "kernel_sources": []
+}
