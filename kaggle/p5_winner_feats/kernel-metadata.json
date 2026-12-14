@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p5-winner-features-lgb",
+  "title": "cdd p5 winner features lgb",
+  "code_file": "p5-winner-features-lgb.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["raddar/amex-data-integer-dtypes-parquet-format"],
+  "competition_sources": ["amex-default-prediction"],
+  "kernel_sources": []
+}
