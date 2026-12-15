@@ -1,0 +1,173 @@
+{
+  "threshold_pd": 0.5657617708499542,
+  "best_decline_rate_reweighted": 0.06499720830549345,
+  "test_customers": 924621,
+  "test_at_or_above_threshold": 216959,
+  "test_share_at_or_above_threshold_unweighted": 0.2346464118811924,
+  "sample_declined": 5000,
+  "sample_approved": 5000,
+  "n_features": 7289,
+  "n_variables": 189,
+  "reproduce_max_abs_diff": 0.0,
+  "top3_share_of_upward_push": 0.4196156405331691,
+  "reason1_by_group": {
+    "payment": 0.9284,
+    "delinquency": 0.0476,
+    "balance": 0.022,
+    "spend": 0.002
+  },
+  "top_variables": [
+    {
+      "variable": "P_2",
+      "group": "payment",
+      "share_reason1": 0.9284,
+      "share_in_top3": 0.9734,
+      "mean_contribution_declined": 1.6998568110833643,
+      "mean_contribution_approved": -0.5171352736858338,
+      "median_latest_declined": 0.3100000023841858,
+      "median_latest_approved": 0.7799999713897705
+    },
+    {
+      "variable": "R_1",
+      "group": "risk",
+      "share_reason1": 0.0,
+      "share_in_top3": 0.28,
+      "mean_contribution_declined": 0.15184561888230327,
+      "mean_contribution_approved": -0.102141981395581,
+      "median_latest_declined": 0.25,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "D_39",
+      "group": "delinquency",
+      "share_reason1": 0.04,
+      "share_in_top3": 0.2516,
+      "mean_contribution_declined": 0.22314530264938476,
+      "mean_contribution_approved": -0.08232745743999047,
+      "median_latest_declined": 7.0,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "B_4",
+      "group": "balance",
+      "share_reason1": 0.0084,
+      "share_in_top3": 0.2516,
+      "mean_contribution_declined": 0.15236116958591484,
+      "mean_contribution_approved": -0.07766039878977,
+      "median_latest_declined": 26.0,
+      "median_latest_approved": 4.0
+    },
+    {
+      "variable": "B_3",
+      "group": "balance",
+      "share_reason1": 0.009,
+      "share_in_top3": 0.2494,
+      "mean_contribution_declined": 0.20892971535659727,
+      "mean_contribution_approved": -0.038986939516125696,
+      "median_latest_declined": 0.3799999952316284,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "D_42",
+      "group": "delinquency",
+      "share_reason1": 0.0038,
+      "share_in_top3": 0.1718,
+      "mean_contribution_declined": 0.10382386783691264,
+      "mean_contribution_approved": -0.0084439797426882,
+      "median_latest_declined": 0.17000000178813934,
+      "median_latest_approved": 0.019999999552965164
+    },
+    {
+      "variable": "D_41",
+      "group": "delinquency",
+      "share_reason1": 0.0,
+      "share_in_top3": 0.1546,
+      "mean_contribution_declined": 0.0874072281157223,
+      "mean_contribution_approved": -0.044628291269347566,
+      "median_latest_declined": 0.0,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "D_43",
+      "group": "delinquency",
+      "share_reason1": 0.002,
+      "share_in_top3": 0.1506,
+      "mean_contribution_declined": 0.09420797466664292,
+      "mean_contribution_approved": -0.031114554353834988,
+      "median_latest_declined": 0.17000000178813934,
+      "median_latest_approved": 0.07999999821186066
+    },
+    {
+      "variable": "B_2",
+      "group": "balance",
+      "share_reason1": 0.0004,
+      "share_in_top3": 0.1442,
+      "mean_contribution_declined": 0.20421404862962914,
+      "mean_contribution_approved": -0.03456105583916378,
+      "median_latest_declined": 0.029999999329447746,
+      "median_latest_approved": 0.8100000023841858
+    },
+    {
+      "variable": "B_1",
+      "group": "balance",
+      "share_reason1": 0.0034,
+      "share_in_top3": 0.1066,
+      "mean_contribution_declined": 0.17980076450440477,
+      "mean_contribution_approved": -0.04108128034768682,
+      "median_latest_declined": 0.2199999988079071,
+      "median_latest_approved": 0.019999999552965164
+    },
+    {
+      "variable": "S_3",
+      "group": "spend",
+      "share_reason1": 0.002,
+      "share_in_top3": 0.0646,
+      "mean_contribution_declined": 0.11068806238241302,
+      "mean_contribution_approved": -0.021638915807541566,
+      "median_latest_declined": 0.25,
+      "median_latest_approved": 0.15000000596046448
+    },
+    {
+      "variable": "D_49",
+      "group": "delinquency",
+      "share_reason1": 0.0018,
+      "share_in_top3": 0.054,
+      "mean_contribution_declined": 0.029720269269464944,
+      "mean_contribution_approved": -0.009285461688007375,
+      "median_latest_declined": -1.0,
+      "median_latest_approved": -1.0
+    },
+    {
+      "variable": "R_5",
+      "group": "risk",
+      "share_reason1": 0.0,
+      "share_in_top3": 0.0176,
+      "mean_contribution_declined": 0.025719684229277347,
+      "mean_contribution_approved": -0.01230700214886719,
+      "median_latest_declined": 0.0,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "D_44",
+      "group": "delinquency",
+      "share_reason1": 0.0,
+      "share_in_top3": 0.0156,
+      "mean_contribution_declined": 0.05434591741573033,
+      "mean_contribution_approved": -0.04346624975961183,
+      "median_latest_declined": 2.0,
+      "median_latest_approved": 0.0
+    },
+    {
+      "variable": "B_24",
+      "group": "balance",
+      "share_reason1": 0.0006,
+      "share_in_top3": 0.0146,
+      "mean_contribution_declined": 0.015795857572246275,
+      "mean_contribution_approved": -0.0031420588855735356,
+      "median_latest_declined": 0.0,
+      "median_latest_approved": 0.0
+    }
+  ],
+  "note": "SHAP in log-odds, averaged over the 5 p5 fold models; variables are anonymised in the source data",
+  "elapsed_s": 3071
+}
