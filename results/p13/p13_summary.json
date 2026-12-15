@@ -1,0 +1,47 @@
+{
+  "neg_weight": 20,
+  "bins": 10,
+  "p1": {
+    "sample_default_rate": 0.2589336105100531,
+    "population_default_rate": 0.01717036619171254,
+    "mean_pd_population_raw": 0.10143117904706653,
+    "mean_pd_population_shifted": 0.017411242722206732,
+    "sample, raw PD": {
+      "brier": 0.06784351305942198,
+      "ece": 0.0031789078867890666,
+      "max_bin_gap": 0.011798219709187568
+    },
+    "population, raw PD": {
+      "brier": 0.04566019608957882,
+      "ece": 0.084260812855354,
+      "max_bin_gap": 0.5159011102987624
+    },
+    "population, prior-shifted PD": {
+      "brier": 0.011826880986424081,
+      "ece": 0.0004991090861243299,
+      "max_bin_gap": 0.0036207323580450534
+    }
+  },
+  "p8": {
+    "sample_default_rate": 0.2589336105100531,
+    "population_default_rate": 0.01717036619171254,
+    "mean_pd_population_raw": 0.10055315993704314,
+    "mean_pd_population_shifted": 0.017380473141380994,
+    "sample, raw PD": {
+      "brier": 0.0669767405410479,
+      "ece": 0.0024300250657159957,
+      "max_bin_gap": 0.010047304696520376
+    },
+    "population, raw PD": {
+      "brier": 0.04505116041735672,
+      "ece": 0.08338279374533059,
+      "max_bin_gap": 0.5124590034651402
+    },
+    "population, prior-shifted PD": {
+      "brier": 0.011736744536960367,
+      "ece": 0.0004385258531496263,
+      "max_bin_gap": 0.0031768520614385565
+    }
+  },
+  "elapsed_s": 5
+}

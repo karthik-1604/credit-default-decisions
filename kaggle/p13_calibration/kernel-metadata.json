@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p13-calibration",
+  "title": "cdd p13 calibration",
+  "code_file": "p13-calibration.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["karthiksatya1610/cdd-src"],
+  "competition_sources": [],
+  "kernel_sources": ["karthiksatya1610/cdd-p1-default-model", "karthiksatya1610/cdd-p8-series-lgb"]
+}
