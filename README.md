@@ -50,6 +50,33 @@ and October 2019.
 
 ![PSI by month](results/p11/fig_psi_by_month.png)
 
+**Reason codes for declined applicants.** A lender has to tell a declined applicant why. SHAP values (LightGBM's
+exact TreeSHAP, averaged over the 5 fold models) were summed per raw variable for 5,000 declined test customers.
+
+- **The best model cannot give useful reasons.** In p8, the top reason for 99.9% of declines is the stacked
+  statement risk score from p7. It adds +4.07 log-odds on average; the strongest raw variable adds +0.17.
+  "Another model scored you high" explains nothing to an applicant.
+- **p5, the same model without the stacked score, can.** P_2 (payment) is the first reason for 93% of declines
+  (median latest value 0.31 for declined against 0.78 for approved). R_1, D_39, B_4 and B_3 each appear in about
+  a quarter of the top three reasons.
+- **The trade-off is explicit:** p5 gives up 0.0017 of private leaderboard score (0.80505 against 0.80671) for
+  reasons that name the customer's own data. Both decline about the same share (6.5% and 6.4%).
+- In both runs the rebuilt features reproduce the recorded predictions exactly, and the SHAP values add up to the
+  model's raw score for every customer.
+- The variables are anonymised in the source data, so a reason reads "P_2 (payment)", not a sentence.
+
+![Reason codes, p5](results/p12b/fig_reason_codes.png)
+
+**Calibration.** The cutoff only needs the ranking, but expected loss and pricing need the PD itself.
+
+- On the training sample the PDs are well calibrated (p8: ECE 0.002).
+- On the real population they overstate risk badly (ECE 0.083; in the riskiest bins by up to 51 points),
+  because the model learned the sample's 25.9% default rate.
+- **Dividing the odds by 20 (the sampling ratio) fixes it with no refitting:** ECE 0.0004, mean PD 1.74% against
+  the observed 1.72%, every bin on the diagonal.
+
+![Calibration](results/p13/fig_calibration.png)
+
 ## What each step does and why
 
 - **p1 `kaggle/p1_baseline`.** Two LightGBM models with 5 customer level folds (seed 42, used in every step):
@@ -81,12 +108,22 @@ and October 2019.
   to the loss/profit ratio, and a bootstrap for the value of a better model.
 - **p11 `kaggle/p11_stability`, p11b `kaggle/p11b_r1_check`.** PSI of scores and of the 10 strongest inputs, by
   month, on raw values and as the model sees them; plus the check that explained R_1.
+- **p12 `kaggle/p12_reason_codes`, p12b `kaggle/p12b_reason_codes_p5`.** Reason codes for declined test
+  customers from p8 and from p5. The features are rebuilt with the training code for a sample of 10,000 customers
+  and must reproduce the recorded predictions before any SHAP value is computed.
+- **p13 `kaggle/p13_calibration`.** Reliability, Brier score and ECE on the sample and on the re-weighted
+  population, before and after the prior-shift correction.
+- **Shared code `src/cdd`.** The metric, the business layer, PSI and calibration, which the phase scripts had
+  carried inline, now live in one tested package. `kaggle/src_check` recomputes every value in the p10 and p11
+  summaries with it: all 217 match. The phase scripts stay as they ran.
 
 ## Repository layout
 
 ```
 kaggle/<step>/        one folder per Kaggle kernel: the script that ran + kernel-metadata.json (its inputs)
 results/<step>/       what each kernel wrote: summaries, per fold scores, cutoff table, charts
+src/cdd/              metric, business layer, stability (PSI) and calibration, as a package
+tests/                unit tests, run by GitHub Actions on every push
 journey.md            build log, day by day
 requirements.txt      packages (standard Kaggle Python image)
 ```
@@ -97,19 +134,25 @@ Each folder under `kaggle/` is one Kaggle kernel (`kernel-metadata.json` lists i
 
 - **Inputs:** the competition data and the public parquet conversion
   [raddar/amex-data-integer-dtypes-parquet-format](https://www.kaggle.com/datasets/raddar/amex-data-integer-dtypes-parquet-format).
-- **Run order:** p1 → p2 → p3 → p4 → p5 → p6 → p7 → p8 → p9 → p10 → p11.
+- **Run order:** p1 → p2 → p3 → p4 → p5 → p6 → p7 → p8 → p9 → p10 → p11, then p12, p12b, p13 and src_check.
+- **Shared code on Kaggle:** p12, p12b, p13 and src_check import `src/cdd`, attached as a private Kaggle dataset
+  made from this repository's `src/cdd` folder.
 - **Hardware:** a Kaggle CPU session works for everything except p3, which needs a GPU.
+- **Tests:** `pip install -e ".[test]"`, then `pytest`.
 - **Outputs:** `results/` holds the summaries, per fold scores, cutoff table and charts each kernel wrote.
+  Per customer reason codes are not included, because they carry the competition's customer IDs.
 
 ## Limitations
 
 - The unit economics are illustrative. In practice, profit per account and loss given default come from finance.
-- Scores are ranked well but not calibrated to absolute default probabilities.
+- PDs are calibrated to the population only through the known sampling ratio (odds / 20). A real portfolio
+  would recalibrate on its own recent outcomes.
 - No fairness analysis is possible: the data has no demographic variables.
-- Reason codes for declined applicants (SHAP) are not included yet.
+- Reason codes name anonymised variables. A real adverse action notice maps each variable to a plain statement.
 
 ## Credits
 
 - Feature and stacking ideas: the 1st place solution write up of this competition (jxzly).
 - Parquet conversion of the data: raddar.
-- All modelling, the business layer and the stability analysis are my own implementation.
+- All modelling, the business layer, the stability analysis, the reason codes and the calibration are my own
+  implementation.

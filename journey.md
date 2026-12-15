@@ -26,3 +26,13 @@
 - p11, stability: scores are stable (PSI 0.03 after 19 months) and D_42 is the input to watch.
 - p11b: R_1's PSI of 9.68 turned out to be a train/test preprocessing mismatch in the parquet copy, not drift.
   The denoising step already neutralises it.
+
+**2026-12-15**
+- Moved the metric, business layer and PSI into `src/cdd` with unit tests on GitHub Actions. A Kaggle check
+  recomputed all 217 values in the p10 and p11 summaries with it: every one matches.
+- p12, reason codes on p8: the stacked statement risk score is the top reason for 99.9% of declines. The most
+  accurate model gives the least useful reasons.
+- p12b, the same on p5 (no stacked score): P_2 (payment) leads for 93% of declines and the other reasons spread
+  over risk, delinquency and balance variables. Cost: 0.0017 private leaderboard score.
+- p13, calibration: PDs are calibrated on the sample but far too high for the real population. Dividing the odds
+  by 20 brings every bin onto the diagonal with no refitting.
