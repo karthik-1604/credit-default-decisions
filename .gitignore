@@ -17,3 +17,6 @@ __pycache__/
 .vscode/
 .env
 kaggle.json
+
+# per-customer outputs (competition customer IDs are not redistributed)
+results/**/p12_reason_codes.csv

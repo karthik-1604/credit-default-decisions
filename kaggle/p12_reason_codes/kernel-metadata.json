@@ -1,0 +1,13 @@
+{
+  "id": "karthiksatya1610/cdd-p12-reason-codes",
+  "title": "cdd p12 reason codes",
+  "code_file": "p12-reason-codes.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["raddar/amex-data-integer-dtypes-parquet-format", "karthiksatya1610/cdd-src"],
+  "competition_sources": [],
+  "kernel_sources": ["karthiksatya1610/cdd-p7-series-oof", "karthiksatya1610/cdd-p8-series-lgb"]
+}
